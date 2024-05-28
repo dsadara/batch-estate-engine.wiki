@@ -1,1 +1,3 @@
 서비스를 개발하면서 생긴 문제점과 해결책을 정리한 Wiki입니다.
+
+1. [데이터 테이블 설계](https://github.com/dsadara/batch-estate-engine/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%85%8C%EC%9D%B4%EB%B8%94-%EC%84%A4%EA%B3%84)
