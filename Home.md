@@ -1,1 +1,1 @@
-Welcome to the batch-estate-engine wiki!
+서비스를 개발하면서 생긴 문제점과 해결책을 정리한 Wiki입니다.
