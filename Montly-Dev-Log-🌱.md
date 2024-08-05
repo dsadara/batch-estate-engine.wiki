@@ -33,7 +33,7 @@
   - [X] PK BIGINT -> INT로 변경
   - [X] 3NF 정규화 실시 (Transitive Dependency 제거)
 
-## 202406 개선할 사항 🚀
+## 202406 개선 사항 🚀
 
 - [X] 최적화 테이블로 마이그레이션
   - [X] flyway 도입
@@ -41,3 +41,27 @@
   - [X] 데이터 타입 변경
   - [X] default, not null 제약조건 추가
   - [X] 테이블 정규화 완료
+
+## 202407 개선 사항 🚀
+
+- [X] 마이그레이션 어플리케이션 적용
+  - [X] 3차 정규화 적용 (일대일 매핑)
+    - [X] RealEstate, Sale(또는 Rent) 엔티티를 동시에 처리하는 ItemProcessor 구현
+    - [X] RealEstate, Sale(또는 Rent) 엔티티를 동시에 저장하는 ItemWriter 구현
+  - [X] DB 스키마와 Entity 일치화 작업
+    - [X] 불일치 타입 수정
+    - [X] 제약조건 추가
+    - [X] 매핑 테스트
+- [X] API 구축 ([Hogang-yes](https://github.com/dsadara/Hogang-yes))
+  - [X] RealEstate, Sale, Rent 테이블과 ORM 매핑
+  - [X] 부동산 검색, 부동산 상세 검색, 매매 정보 검색, 전월세 정보 검색 구현
+  - [X] Swagger API 명세서 구현
+
+## 202407 개선할 사항 🚀
+
+- [X] CI(Continuos Integration) 구축
+  - [X] 배포 스크립트 작성
+  - [X] Travis CI로 자동 빌드 기능 구현
+  - [X] Aws S3에 빌드 파일 저장 구현
+- [X] CD(Continous Deployment) 구축
+  - [X] Aws CodeDeploy로 배포 자동화 구현
