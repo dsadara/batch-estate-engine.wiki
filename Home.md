@@ -1,5 +1,5 @@
 ## 좌충우돌 서비스 개발기 🦧
-서비스를 개발하면서 생긴 문제점과 해결책을 정리하였습니다.
+모듈을 개발하면서 생긴 문제점과 해결책을 정리하였습니다.
 
 1. [데이터 테이블 최적화](https://github.com/dsadara/batch-estate-engine/wiki/1.-%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%85%8C%EC%9D%B4%EB%B8%94-%EC%84%A4%EA%B3%84)   
 
